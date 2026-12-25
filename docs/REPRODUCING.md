@@ -34,6 +34,20 @@ The six-method study reports the budget multiplier as one plus `budget_fraction`
 
 Use unrounded records to compute differences. For example, at the largest cap in `results/paired/paired_summary.csv`, the mean gaps are 0.015565 and 0.017346. The paired LP-minus-greedy interval is [−0.003326, −0.000235]. Neither method left a cell empty. Visit counts and buffer swaps are post hoc diagnostics on the same seeds.
 
+## Sampling and budget conventions
+
+Stage numbers below start at 1. The Python loops start at 0. Write M_h for the number of policies returned at stage h and m for the sum of M_h over stages 2 through H−1. All roll-ins share the initial observation law. The terminal game uses the known reward. Thus calibrated PCE methods spend c × m calibration episodes at c episodes per relevant policy. The three-stage library examples only fit the intermediate game and handle the root separately.
+
+For an event with empirical frequency row D and largest entry c_max, the LP requires D w ≥ t c_max − 2β. The fields `calibration_beta` and `lp_slack` store β = 0.005. Both LP and greedy use the same 0.01 additive allowance. The empirical LP solver checks the 2β constraint up to numerical tolerance. The 3β condition in the proof allows approximate solutions. The zero-slack population diagnostic in Appendix T uses true occupancies only for evaluation.
+
+For the sufficient schedule, `certified_calibration_count` in `code/acmg_experiments/mixture.py` takes the calibration failure probability δ_w as its `delta` argument (δ/4 in Algorithm 1). It uses β = η/(64R) and returns ceil(5 log(2HMFS/δ_w)/β) samples per member. The theorem bounds costs over all H stages. The experimental grids use fixed counts.
+
+For a common episode cap B, subtract the method's own provider and calibration charges to obtain the remaining budget D_fit. Real-successor fitting uses floor(D_fit/(H−1)) episodes per nonterminal stage. In the matched-cap model comparison in Appendix I, each of the MLE and PE buffers gets floor(D_fit/(2(H−1))) episodes per stage. Pseudo-successors require no environment episodes. The experiments use direct matrix solves in place of the iterative solver analyzed in Appendix O.
+
+Appendix P uses a separate recurrent-reward control without calibration. Its cap is the PCE cost plus 2(H−1)n. The privileged reference in that control uses only the fitting allowance 2(H−1)n.
+
+Appendix H also compares methods at a common fitting count computed after reserving the provider and 128m calibration episodes. The main calibration scan uses a cap based on 64m at every scan point. The follow-up in Appendix T fixes fitting counts explicitly. In both matched-fitting comparisons total spend can differ across methods.
+
 ## Fresh simulation
 
 The following commands generate new trajectories. Full grids can take hours and require more disk space than the replay checks. The launchers set one BLAS thread per worker. Run each command in a fresh output directory. The base launcher writes to `derived/reruns/`, and the extended launcher writes to `derived/runs/` and accepts an optional `--output` path.

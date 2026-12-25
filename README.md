@@ -23,7 +23,7 @@ python examples/calibrate.py
 
 On Windows PowerShell, activate with `.\.venv\Scripts\Activate.ps1`. For Conda, use `conda env create -f environment.yml` and `conda activate cover_learning` instead of the venv and pip steps.
 
-The first example sends three policies to event A and one to B. Equal weights visit B one quarter of the time. The LP balances the two events.
+The first example sends three policies to event A and one to B. Equal weights visit B one quarter of the time. The example uses zero slack to illustrate the population objective. The LP balances the two events.
 
 ```text
 Equal  P(A)=0.75  P(B)=0.25  min coverage=0.25
@@ -39,6 +39,12 @@ python code/run_library_mixture.py --sizes 8 --budgets 8192 --seeds 1 --workers 
 ```
 
 Open `derived/demo/all_results.csv`. Each method has 8,192 episodes. The calibrated method spends 256 on calibration and 7,936 on fitting. The two baselines spend all 8,192 on fitting. Use a fresh output directory when changing the grid. A single seed is useful for checking the pipeline. The paper averages over the full grid.
+
+## Match the paper's settings
+
+- **Calibration.** The empirical LP and greedy runs use β = 0.005. The additive allowance in the event constraint is **2β = 0.01**. The theoretical schedule in Theorem 2 chooses β from the target accuracy.
+- **Fitting.** Algorithm 1 uses observed successors. Algorithms 2 and 3 use a fitted transition model. The experiments solve the local matrix games directly and use the known terminal reward. In the calibrated PCE comparisons, calibration covers stages 2 through H−1 and fitting covers stages 1 through H−1.
+- **Budgets.** Each method pays its own collection costs. The [reproduction guide](docs/REPRODUCING.md#sampling-and-budget-conventions) explains the stage counts, integer rounding, and experiments with matched fitting counts.
 
 ## Recompute a paper result
 

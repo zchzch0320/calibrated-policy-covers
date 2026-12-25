@@ -6,7 +6,7 @@ We vary the calibration count at fixed total budgets and at matched fitting coun
 - Provider: PCE (64 regression, 24 tests, 24 centers,
   gamma=.15, gamma_prime=.4, 2H rounds); provider seed is 100+case seed.
 - Calibration: 16, 32, 64, 128 full episodes per relevant member. Each count
-  uses a prefix of the same saved observation/action trajectories. Slack .005.
+  uses a prefix of the same saved observation/action trajectories. The parameter β is .005. The LP constraint and greedy score use 2β = .01.
 - Methods: LP, 256-step greedy, empirical L1 (alpha=.01, convex epigraph
   optimization), event max, event subset, equal PCE, uniform actions.
 - Fixed caps: N_PCE + 64*sum(M_h, h=2..H-1) + 2*(H-1)*n_ref,
