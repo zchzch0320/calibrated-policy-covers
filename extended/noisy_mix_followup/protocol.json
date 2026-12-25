@@ -1,0 +1,38 @@
+{
+  "version": "noisy-mix-20261108-v1",
+  "base_hash": "ba8177edbc364e279dac214d9e90da4a4041f480ad32358ad0a671be654a4f53",
+  "setting": [
+    10,
+    4
+  ],
+  "primary_mix": 0.1,
+  "original_secondary_mixes": [
+    0.02,
+    0.05
+  ],
+  "original_seeds": [
+    20000,
+    20031
+  ],
+  "independent_seeds": [
+    20032,
+    20063
+  ],
+  "caps": [
+    1.25,
+    2,
+    5
+  ],
+  "tasks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "mix": "One choice per fitting episode between full LP roll-in and full independent-uniform-action roll-in. Current joint action is uniform in either arm. Same mixture at every fitted stage. No use of evaluator latent states or of observed empty cells in choosing weights.",
+  "cost": "Same per-seed cap ceil(c*(PCE+256*calibrated_members)). LP, mixed LP, and greedy pay identical PCE and calibration costs. Uniform actions spend the full cap on fitting. Equal four-task reuse.",
+  "endpoint": "For each seed take the largest exact Nash gap across four tasks before averaging seeds. Primary is the largest cap. Report mean difference, paired two-sided t interval and Holm adjustment within the three predeclared comparisons of mix10 vs LP, greedy256 and uniform, separately for each seed panel. Other rates and caps descriptive.",
+  "original_design": "All 32 prior seeds, including those without missing cells. Independently thin the frozen LP trajectory-count increments without replacement and replace the selected count with fresh independent uniform rollouts. Integer joint histograms are sufficient for the original regression. Physical replay costs and hypothetical algorithm episode ledger are distinct.",
+  "holdout_design": "Fresh environment, PCE, calibration and direct trajectory fitting for LP, mix10, greedy256 and uniform. No choice between mixing rates using holdout performance. The tested setting is selected following the previous experiment.",
+  "audit": "Inspect each of three last-stage lanes in all original seeds. Compare unconstrained max reach, maximum within the saved cover, population LP occupancy after empirical calibration, exact simultaneous max-min lane mass within the same cover, empirical lane constraint and actual counts. Evaluator-only counterfactuals."
+}

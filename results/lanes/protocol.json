@@ -1,0 +1,127 @@
+{
+  "version": "noisy-bottleneck-20261107-v1",
+  "source_hash": "cc6dd72c7657727e2c5c48478b7e8b43a21a1c3559c4cc7ee09b8244193f6370",
+  "mode": "formal",
+  "scenarios": [
+    [
+      6,
+      2
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      10,
+      4
+    ]
+  ],
+  "seeds": [
+    20000,
+    20001,
+    20002,
+    20003,
+    20004,
+    20005,
+    20006,
+    20007,
+    20008,
+    20009,
+    20010,
+    20011,
+    20012,
+    20013,
+    20014,
+    20015,
+    20016,
+    20017,
+    20018,
+    20019,
+    20020,
+    20021,
+    20022,
+    20023,
+    20024,
+    20025,
+    20026,
+    20027,
+    20028,
+    20029,
+    20030,
+    20031
+  ],
+  "variants": [
+    [
+      "lp",
+      256
+    ],
+    [
+      "greedy",
+      256
+    ],
+    [
+      "greedy4096",
+      256
+    ],
+    [
+      "lp",
+      64
+    ],
+    [
+      "greedy",
+      64
+    ],
+    [
+      "greedy4096",
+      64
+    ],
+    [
+      "equal",
+      0
+    ],
+    [
+      "uniform_actions",
+      0
+    ]
+  ],
+  "budget_multipliers": [
+    1.25,
+    2.0,
+    5.0
+  ],
+  "tasks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "primary": "LP cal256 versus greedy256 cal256 and uniform actions at budget multiplier5; four settings; eight paired contrasts, Holm family.",
+  "secondary": "All variants and all caps retained; cal64 and greedy4096 are sensitivity controls, never selected by test gap.",
+  "budget": "Within each provider seed all methods share ceil(multiplier*(PCE+256*member_sum)); own costs deducted; uniform spends entire cap fitting; all tasks reuse data equally.",
+  "environment": {
+    "states": 4,
+    "hidden_coordinates": 2,
+    "gate_high": "1-1/(5H)",
+    "gate_low": "1/(5H)",
+    "gate_alpha": "1/H",
+    "terminal_base_diagonal": 0.55,
+    "terminal_base_off_diagonal": 0.15,
+    "terminal_amplitude": 0.08
+  },
+  "provider": {
+    "regression": 64,
+    "centers": 24,
+    "tests": 24,
+    "rounds": "S*H",
+    "gamma": 0.15,
+    "gamma_prime": 0.4
+  },
+  "diagnostics": "True occupancies, target reachability, Bellman residuals, and terminal variance are evaluator-only; no oracle cover enters learning.",
+  "failures": "Record and retain empty-cover and optimizer equal fallbacks; whole-case failures explicitly reported; no stopping on significance.",
+  "replication": "New environment/provider/calibration/fitting seeds, distinct from previous studies; no performance-driven parameter selection.",
+  "caveat": "Practical PCE counts do not certify sufficient theoretical schedules; conditional cover failures are measured, not discarded."
+}

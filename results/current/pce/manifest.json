@@ -1,0 +1,13 @@
+{
+  "arguments": {
+    "kind": "pce",
+    "workers": 8,
+    "seeds": null
+  },
+  "seeds": 8,
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "status": "complete",
+  "elapsed": 1689.0108763230965,
+  "rows": 288
+}

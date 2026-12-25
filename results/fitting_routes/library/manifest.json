@@ -1,0 +1,24 @@
+{
+  "arguments": {
+    "sizes": [
+      8,
+      32,
+      128
+    ],
+    "budgets": [
+      8192,
+      32768,
+      131072
+    ],
+    "seeds": 16,
+    "p": 6,
+    "n_calibration": 32,
+    "beta": 0.005,
+    "workers": 6
+  },
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "status": "complete",
+  "elapsed": 7.394319328479469,
+  "rows": 432
+}

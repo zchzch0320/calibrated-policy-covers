@@ -1,0 +1,39 @@
+\begin{center}\small
+\begin{longtable}{@{}lccccr@{}}
+\caption{Shared-data reward tasks at reference allocation 4,096, eight seeds. Every method pays once for its own collection and for all three fits. Worst gap is maximized over tasks before averaging over seeds. All gaps are in units of $10^{-3}$.}\label{tab:reuse-4096}\\
+\toprule
+Method & Success & Failure & Tradeoff & Worst & Seconds \\
+\midrule\endfirsthead
+\toprule
+Method & Success & Failure & Tradeoff & Worst & Seconds \\
+\midrule\endhead
+LP & $14.64\pm1.35$ & $14.64\pm1.35$ & $4.01\pm0.78$ & $14.64\pm1.35$ & 232.50 \\
+Greedy & $13.73\pm1.45$ & $13.73\pm1.45$ & $3.85\pm0.69$ & $13.73\pm1.45$ & 232.62 \\
+$L_1$ & $19.31\pm1.23$ & $19.31\pm1.23$ & $5.13\pm0.40$ & $19.31\pm1.23$ & 233.25 \\
+Event max & $19.06\pm0.78$ & $19.06\pm0.78$ & $4.45\pm0.47$ & $19.06\pm0.78$ & 232.59 \\
+Event subset & $18.26\pm0.95$ & $18.26\pm0.95$ & $4.59\pm0.72$ & $18.26\pm0.95$ & 232.59 \\
+Equal PCE & $15.44\pm1.22$ & $15.44\pm1.22$ & $3.71\pm0.43$ & $15.44\pm1.22$ & 232.37 \\
+Uniform actions & $9.27\pm1.29$ & $9.27\pm1.29$ & $2.29\pm0.49$ & $9.27\pm1.29$ & 0.47 \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\begin{center}\small
+\begin{longtable}{@{}lccccr@{}}
+\caption{Shared-data reward tasks at reference allocation 16,384, eight seeds. Every method pays once for its own collection and for all three fits. Worst gap is maximized over tasks before averaging over seeds. All gaps are in units of $10^{-3}$.}\label{tab:reuse-16384}\\
+\toprule
+Method & Success & Failure & Tradeoff & Worst & Seconds \\
+\midrule\endfirsthead
+\toprule
+Method & Success & Failure & Tradeoff & Worst & Seconds \\
+\midrule\endhead
+LP & $9.42\pm0.91$ & $9.42\pm0.91$ & $1.95\pm0.40$ & $9.42\pm0.91$ & 232.83 \\
+Greedy & $7.90\pm0.95$ & $7.90\pm0.95$ & $1.69\pm0.37$ & $7.90\pm0.95$ & 233.27 \\
+$L_1$ & $10.81\pm0.92$ & $10.81\pm0.92$ & $1.97\pm0.22$ & $10.81\pm0.92$ & 235.67 \\
+Event max & $9.90\pm1.59$ & $9.90\pm1.59$ & $2.04\pm0.47$ & $9.90\pm1.59$ & 233.26 \\
+Event subset & $9.57\pm1.24$ & $9.57\pm1.24$ & $1.80\pm0.38$ & $9.57\pm1.24$ & 233.26 \\
+Equal PCE & $10.49\pm0.71$ & $10.49\pm0.71$ & $2.07\pm0.27$ & $10.49\pm0.71$ & 234.77 \\
+Uniform actions & $7.64\pm0.86$ & $7.64\pm0.86$ & $1.59\pm0.32$ & $7.64\pm0.86$ & 0.62 \\
+\bottomrule
+\end{longtable}
+\end{center}

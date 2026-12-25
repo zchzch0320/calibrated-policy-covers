@@ -1,0 +1,11 @@
+{
+  "arguments": {
+    "workers": 6,
+    "seeds": 16
+  },
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "status": "complete",
+  "elapsed": 8.344599694944918,
+  "rows": 1008
+}

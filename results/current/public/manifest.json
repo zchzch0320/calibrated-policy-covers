@@ -1,0 +1,13 @@
+{
+  "arguments": {
+    "kind": "public",
+    "workers": 8,
+    "seeds": null
+  },
+  "seeds": 16,
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "status": "complete",
+  "elapsed": 8.069262660108507,
+  "rows": 720
+}

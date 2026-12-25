@@ -1,0 +1,5167 @@
+{
+  "groups": [
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "equal",
+      "gap": {
+        "mean": 0.030313167983458674,
+        "se": 0.0079057001679067,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.130126953125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.012023561226669699,
+        "se": 2.7231753458103255e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "lp",
+      "gap": {
+        "mean": 0.018470055206355564,
+        "se": 0.0019961487220020806,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49013627185009667,
+        "se": 0.0009835484504854873,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03652852529194206,
+        "se": 0.0027416427662679344,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.017505650870524178,
+        "se": 0.0019584104772699283,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.01477798679843545,
+        "se": 2.3843395497338725e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.014690080058244431,
+        "se": 0.0019660799158771084,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.011942933313548565,
+        "se": 4.1330744103814995e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.01594724462923642,
+        "se": 0.0026440036981838074,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.011966472840867937,
+        "se": 2.998373869482206e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "equal",
+      "gap": {
+        "mean": 0.020407803634909703,
+        "se": 0.0022928428221272697,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.130126953125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.028707371384371072,
+        "se": 0.000279809755831997,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "lp",
+      "gap": {
+        "mean": 0.010151737092509397,
+        "se": 0.0011988720226390102,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49013627185009667,
+        "se": 0.0009835484504854873,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.05114559375215322,
+        "se": 0.0023606033348036524,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.007846978712241728,
+        "se": 0.0007566853866483227,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03048640867928043,
+        "se": 0.00015541323299132518,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.007999287358617269,
+        "se": 0.0009040424405185538,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.027587731718085706,
+        "se": 4.480106120936909e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.007539356841823212,
+        "se": 0.0011586447583882813,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.02737924229586497,
+        "se": 4.7298103894944345e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "equal",
+      "gap": {
+        "mean": 0.008189088135232767,
+        "se": 0.0011505306639861244,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.130126953125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09579614643007517,
+        "se": 0.00021302142064573984,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "lp",
+      "gap": {
+        "mean": 0.004432476795353087,
+        "se": 0.00046747030779315966,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49013627185009667,
+        "se": 0.0009835484504854873,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.11665338615421206,
+        "se": 0.0025250002110732564,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.00480429293961121,
+        "se": 0.00041385961179169747,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09522182878572494,
+        "se": 0.0001446132099417261,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.0043722128358127735,
+        "se": 0.0006735579239447805,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09272194694494829,
+        "se": 0.00013288019739734756,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.004483706367884845,
+        "se": 0.0002853280190536763,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09232720715226606,
+        "se": 8.318660277170004e-05,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "equal",
+      "gap": {
+        "mean": 0.12148550694926905,
+        "se": 0.018771782271273525,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.031693458557128906,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.012146107677835971,
+        "se": 3.3533864685907754e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "lp",
+      "gap": {
+        "mean": 0.018312980094975485,
+        "se": 0.0022684602455642637,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49394004575667844,
+        "se": 0.0019511209777402984,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.06118674826575443,
+        "se": 7.00721554236724e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.017505650870524178,
+        "se": 0.0019584104772699283,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.01475531532196328,
+        "se": 1.9391268864859848e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.014690080058244431,
+        "se": 0.0019660799158771084,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.011928025924135,
+        "se": 1.7477574016246115e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.01594724462923642,
+        "se": 0.0026440036981838074,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.011918889125809073,
+        "se": 2.28926155942637e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "equal",
+      "gap": {
+        "mean": 0.032748828227560325,
+        "se": 0.004102695272743682,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.031693458557128906,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.028237593010999262,
+        "se": 3.08181204629522e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "lp",
+      "gap": {
+        "mean": 0.0108275281241366,
+        "se": 0.0013560401881674946,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49394004575667844,
+        "se": 0.0019511209777402984,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.07736606814432889,
+        "se": 7.848437355628141e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.007846978712241728,
+        "se": 0.0007566853866483227,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.030784965201746672,
+        "se": 0.00015400621612052546,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.007999287358617269,
+        "se": 0.0009040424405185538,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.027454902708996087,
+        "se": 2.500441103697026e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.007539356841823212,
+        "se": 0.0011586447583882813,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.02741593006066978,
+        "se": 5.420809055247438e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "equal",
+      "gap": {
+        "mean": 0.018417176638892606,
+        "se": 0.0023303296117946144,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.031693458557128906,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09598346863640472,
+        "se": 0.00019913431786184756,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "lp",
+      "gap": {
+        "mean": 0.004186892896140895,
+        "se": 0.0005221494020667255,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49394004575667844,
+        "se": 0.0019511209777402984,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.14237377658719197,
+        "se": 0.00011091168366506484,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.00480429293961121,
+        "se": 0.00041385961179169747,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09617505519418046,
+        "se": 0.00035284142692117463,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.0043722128358127735,
+        "se": 0.0006735579239447805,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09235139685915783,
+        "se": 0.00012631814489108098,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.004483706367884845,
+        "se": 0.0002853280190536763,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09232149622403085,
+        "se": 0.00022581094501423872,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "equal",
+      "gap": {
+        "mean": 0.13375295001342655,
+        "se": 0.014118437361227922,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.007842306047677994,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.012580725480802357,
+        "se": 3.7582054349483546e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "lp",
+      "gap": {
+        "mean": 0.03553562762906923,
+        "se": 0.0038586057755576153,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49897722488724144,
+        "se": 0.001005560862836493,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.2046284867101349,
+        "se": 0.0009162785237294161,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.017505650870524178,
+        "se": 0.0019584104772699283,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.015108650317415595,
+        "se": 4.300633251025062e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.014690080058244431,
+        "se": 0.0019660799158771084,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.012254155764821917,
+        "se": 3.602730144702261e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.01594724462923642,
+        "se": 0.0026440036981838074,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.012470911315176636,
+        "se": 8.029630949643599e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "equal",
+      "gap": {
+        "mean": 0.08157144015205046,
+        "se": 0.011073702734611467,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.007842306047677994,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.028960108233150095,
+        "se": 4.908691578225077e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "lp",
+      "gap": {
+        "mean": 0.010147416844985636,
+        "se": 0.0015597398616554261,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49897722488724144,
+        "se": 0.001005560862836493,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.22092119418084621,
+        "se": 0.000921602488115643,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.007846978712241728,
+        "se": 0.0007566853866483227,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.030478813394438475,
+        "se": 3.623200256129088e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.007999287358617269,
+        "se": 0.0009040424405185538,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.027878978697117418,
+        "se": 6.788539239072781e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.007539356841823212,
+        "se": 0.0011586447583882813,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.027705403859727085,
+        "se": 6.390005057486043e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "equal",
+      "gap": {
+        "mean": 0.03674631006884686,
+        "se": 0.0038947146561606224,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.007842306047677994,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09783005842473358,
+        "se": 0.0002365938132229602,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "lp",
+      "gap": {
+        "mean": 0.004304169561150081,
+        "se": 0.0005900656814893221,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49897722488724144,
+        "se": 0.001005560862836493,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.2864135999116115,
+        "se": 0.0009111215005923181,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "public_best",
+      "gap": {
+        "mean": 0.00480429293961121,
+        "se": 0.00041385961179169747,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09497219417244196,
+        "se": 6.828035909332482e-05,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "public_endpoints",
+      "gap": {
+        "mean": 0.0043722128358127735,
+        "se": 0.0006735579239447805,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.0924330162233673,
+        "se": 7.430858914408682e-05,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.004483706367884845,
+        "se": 0.0002853280190536763,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.09226972016040236,
+        "se": 0.00016073834287384843,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "equal",
+      "gap": {
+        "mean": 0.04749843363733701,
+        "se": 0.006950640255360904,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.009884501749183983,
+        "se": 1.4380875526717685e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.030658264023326075,
+        "se": 0.004177862086030196,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.20833333333333331,
+        "se": 0.02012691214748533,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.011616974254138768,
+        "se": 0.00037402935437002335,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.03411843442639349,
+        "se": 0.006003209388943333,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.16770833333333332,
+        "se": 0.007699748544303422,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.011608018015976995,
+        "se": 0.0003802100556881366,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.00681571417953819,
+        "se": 1.1216809380984156e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.02046284799463352,
+        "se": 0.0019715869536457444,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.4995112343439976,
+        "se": 4.844060019840168e-07,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.018552592198830098,
+        "se": 0.0017042864460382098,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "lp",
+      "gap": {
+        "mean": 0.020074926837201544,
+        "se": 0.001821472928734256,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.019182969175744802,
+        "se": 0.002258952376314154,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.018876895522797997,
+        "se": 0.0014401791531378166,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.014266388025134802,
+        "se": 0.00034088183633956647,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "equal",
+      "gap": {
+        "mean": 0.017180578543335885,
+        "se": 0.002364437184321254,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.02817994705401361,
+        "se": 8.91399850417162e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.011761915087833301,
+        "se": 0.0015785266486456077,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.20833333333333331,
+        "se": 0.02012691214748533,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.029469791799783707,
+        "se": 0.00035306939738714876,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.013357440519899504,
+        "se": 0.001810750058104723,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.16770833333333332,
+        "se": 0.007699748544303422,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.029518629307858646,
+        "se": 0.00039260867432257165,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.024461617635097355,
+        "se": 8.39912734726096e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.008126956139862501,
+        "se": 0.0010820890271499486,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.4995112343439976,
+        "se": 4.844060019840168e-07,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.036318434693384916,
+        "se": 0.0016961527251198487,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "lp",
+      "gap": {
+        "mean": 0.007095262244443998,
+        "se": 0.0009817677862375774,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.035343078372534364,
+        "se": 0.0015243604045280807,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.008293778975399187,
+        "se": 0.0006020873090918928,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03204334725160152,
+        "se": 0.0003750030347805012,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "equal",
+      "gap": {
+        "mean": 0.007818992028135838,
+        "se": 0.0009104869038556215,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10123606846900657,
+        "se": 0.00019848792892721365,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.00851903227975416,
+        "se": 0.0010447046165184353,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.20833333333333331,
+        "se": 0.02012691214748533,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10103649197844788,
+        "se": 0.00046786073962663946,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.00680272084671385,
+        "se": 0.0011366750760202298,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.16770833333333332,
+        "se": 0.007699748544303422,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10016973863821477,
+        "se": 0.000341245055073423,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.0954166593728587,
+        "se": 0.00029825705657602795,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.0038534205677798333,
+        "se": 0.00040254049230397575,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.4995112343439976,
+        "se": 4.844060019840168e-07,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10692697676131502,
+        "se": 0.0017910800381726454,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "lp",
+      "gap": {
+        "mean": 0.003960945152447569,
+        "se": 0.0004320768095557884,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10946468252222985,
+        "se": 0.0014994786125748334,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.004374626536427742,
+        "se": 0.0003512263094510189,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10181152611039579,
+        "se": 0.0003194922606578943,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 256.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "equal",
+      "gap": {
+        "mean": 0.07440381466363731,
+        "se": 0.0120805432832521,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.03125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.01006048871204257,
+        "se": 1.1829812387933544e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.061068051327339806,
+        "se": 0.009103870865343,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.09895833333333333,
+        "se": 0.008398185154477655,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.012128529488109052,
+        "se": 3.0624518385297406e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.044721642969704115,
+        "se": 0.0059813929798371935,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.10258838383838384,
+        "se": 0.003058449877219526,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.01206879346864298,
+        "se": 1.580623195871319e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.006831093342043459,
+        "se": 7.364123555299029e-06,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.015227588348357732,
+        "se": 0.002656212696070233,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49987792968749933,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.016492811148054898,
+        "se": 2.274912731973669e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "lp",
+      "gap": {
+        "mean": 0.017619689355201314,
+        "se": 0.0029840106587498533,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.014400301850400865,
+        "se": 6.0046180634079174e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.021350899923426536,
+        "se": 0.0021009761426813416,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.014835750916972756,
+        "se": 1.1285467644012355e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "equal",
+      "gap": {
+        "mean": 0.039629829437173164,
+        "se": 0.006794855842383746,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.03125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.028275475138798356,
+        "se": 3.1023649206966815e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.021430767579426774,
+        "se": 0.002836905324343355,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.09895833333333333,
+        "se": 0.008398185154477655,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03031945350812748,
+        "se": 2.983403641259529e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.018576708768019937,
+        "se": 0.002453053321629638,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.10258838383838384,
+        "se": 0.003058449877219526,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.030161406204570085,
+        "se": 2.512054433358961e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.024280892801471055,
+        "se": 2.65233330647923e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.009218711820765543,
+        "se": 0.0014480943444137857,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49987792968749933,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03433062037220225,
+        "se": 3.488739539584982e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "lp",
+      "gap": {
+        "mean": 0.008396999313864957,
+        "se": 0.0010270382927737463,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03272343968274072,
+        "se": 4.168513074771165e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.009598707516313733,
+        "se": 0.0007788617696474229,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.032539006089791656,
+        "se": 2.975645875944766e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "equal",
+      "gap": {
+        "mean": 0.012992074261038523,
+        "se": 0.002033548374332963,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.03125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10268252406967804,
+        "se": 0.00017690215353589225,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.009806094187244666,
+        "se": 0.0016648264382070265,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.09895833333333333,
+        "se": 0.008398185154477655,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10264965565875173,
+        "se": 0.00017091443089054222,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.008225403607284527,
+        "se": 0.0009701990913789872,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.10258838383838384,
+        "se": 0.003058449877219526,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10151426924858242,
+        "se": 0.00010413208935444027,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.095510010025464,
+        "se": 0.00022728792065338502,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.004185978588507465,
+        "se": 0.0006792813957701655,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49987792968749933,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10491281509166583,
+        "se": 8.353215747014459e-05,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "lp",
+      "gap": {
+        "mean": 0.003645378183905902,
+        "se": 0.0005722093207006359,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10582241235533729,
+        "se": 0.00011374046836477595,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.004684379185909214,
+        "se": 0.0005014855474061804,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10300081269815564,
+        "se": 0.00018047396952271895,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 1024.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "equal",
+      "gap": {
+        "mean": 0.1409255188052779,
+        "se": 0.02046188654181092,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0078125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.0102532192831859,
+        "se": 1.7799040863237155e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.08037891093712672,
+        "se": 0.011634008764556582,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.10416666666666666,
+        "se": 0.012028130608117204,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.018167822738178074,
+        "se": 2.971617547044638e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.08106282488441734,
+        "se": 0.013523900303030025,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.08882575757575757,
+        "se": 0.0016299619916660933,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.018163786560762674,
+        "se": 2.8027031904899595e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.006862001609988511,
+        "se": 1.143262401936058e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.026015584077342595,
+        "se": 0.004605453041188317,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49981867870693397,
+        "se": 0.00012017623149281332,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.023563012131489813,
+        "se": 3.9494523884173244e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "lp",
+      "gap": {
+        "mean": 0.0206829265010289,
+        "se": 0.0028964433764146424,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.021358182711992413,
+        "se": 5.693791609471346e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.03227638275090163,
+        "se": 0.0021183747746618795,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.02101616660365835,
+        "se": 2.7611540172845717e-05,
+        "n": 16
+      },
+      "budget": 8192.0,
+      "episodes": 8192.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "equal",
+      "gap": {
+        "mean": 0.0967860895911782,
+        "se": 0.016522706410093808,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0078125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.028946205391548574,
+        "se": 3.7413114088298944e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.019078407842072514,
+        "se": 0.0031685030974404685,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.10416666666666666,
+        "se": 0.012028130608117204,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.036781215807422996,
+        "se": 5.24653937056995e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.01795119133743204,
+        "se": 0.0021641807113699472,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.08882575757575757,
+        "se": 0.0016299619916660933,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.036591414362192154,
+        "se": 3.220281575449219e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.02436375099932775,
+        "se": 2.7857189620062952e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.00922898400103464,
+        "se": 0.0009091752574921606,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49981867870693397,
+        "se": 0.00012017623149281332,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.04161574220051989,
+        "se": 5.6929141273872764e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "lp",
+      "gap": {
+        "mean": 0.00888562987627231,
+        "se": 0.0009717307189084002,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.04005362623138353,
+        "se": 4.042755400737083e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.009711241739635022,
+        "se": 0.001373907157676976,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.03892443561926484,
+        "se": 4.027987980784396e-05,
+        "n": 16
+      },
+      "budget": 32768.0,
+      "episodes": 32768.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "equal",
+      "gap": {
+        "mean": 0.037461166326571774,
+        "se": 0.006054377722229759,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0078125,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10487737908260897,
+        "se": 0.00026081221422624484,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.009445223951679543,
+        "se": 0.0014331904887333363,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.10416666666666666,
+        "se": 0.012028130608117204,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.110003444890026,
+        "se": 0.00028334891556850935,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.011545860881354578,
+        "se": 0.0015107553755125014,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.08882575757575757,
+        "se": 0.0016299619916660933,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.10899727995274588,
+        "se": 0.00015450797675147862,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "fixed_first",
+      "gap": {
+        "mean": 0.665,
+        "se": 0.0,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.0949855861836113,
+        "se": 0.00025142714119580145,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 0.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.00533547029017984,
+        "se": 0.0007947385995125617,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.49981867870693397,
+        "se": 0.00012017623149281332,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.1128988885320723,
+        "se": 0.00020143242955315957,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "lp",
+      "gap": {
+        "mean": 0.003851712016725059,
+        "se": 0.0007292031603211212,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.5,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.11354919750010595,
+        "se": 0.00015496206505207245,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "method": "return_best",
+      "gap": {
+        "mean": 0.005437411749322295,
+        "se": 0.00038206559368476835,
+        "n": 16
+      },
+      "coverage": {
+        "mean": 0.0,
+        "se": 0.0,
+        "n": 16
+      },
+      "seconds": {
+        "mean": 0.1095399702899158,
+        "se": 0.0001773968413264838,
+        "n": 16
+      },
+      "budget": 131072.0,
+      "episodes": 131072.0,
+      "calibration": 4096.0,
+      "provider": 0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "method": "equal",
+      "gap": {
+        "mean": 0.026172740381987775,
+        "se": 0.001961822540716869,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.4757928816156356,
+        "se": 0.00580230195236343,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 32.02948992466554,
+        "se": 0.19911818456746896,
+        "n": 8
+      },
+      "budget": 146800.0,
+      "episodes": 146798.5,
+      "calibration": 0.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.03469839906263991,
+        "se": 0.006422773603301715,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.30083098234953703,
+        "se": 0.022041469370840314,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 32.031750540598296,
+        "se": 0.19815469724110768,
+        "n": 8
+      },
+      "budget": 146800.0,
+      "episodes": 146800.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.02917086346570337,
+        "se": 0.0030265647388941987,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.3270420834711199,
+        "se": 0.031043125262578943,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 32.03905332973227,
+        "se": 0.1990996972471788,
+        "n": 8
+      },
+      "budget": 146800.0,
+      "episodes": 146800.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.025532286196919877,
+        "se": 0.0032229284913058713,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5202177493342992,
+        "se": 0.006726975766189131,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 32.05745090369601,
+        "se": 0.1978756166246605,
+        "n": 8
+      },
+      "budget": 146800.0,
+      "episodes": 146800.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "method": "lp",
+      "gap": {
+        "mean": 0.027916636983071216,
+        "se": 0.002740992016724424,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5635236015843366,
+        "se": 0.012346384639166628,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 32.04680955328513,
+        "se": 0.19774146348550445,
+        "n": 8
+      },
+      "budget": 146800.0,
+      "episodes": 146800.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.008391255055877282,
+        "se": 0.0010539785416813995,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.25173912519290126,
+        "se": 0.0,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 17.082049876567908,
+        "se": 0.10395430832940422,
+        "n": 8
+      },
+      "budget": 146800.0,
+      "episodes": 146798.125,
+      "calibration": 0.0,
+      "provider": 0.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "method": "equal",
+      "gap": {
+        "mean": 0.01441698211407852,
+        "se": 0.0013889364754438188,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.4757928816156356,
+        "se": 0.00580230195236343,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 38.18991879338864,
+        "se": 0.20018264408627626,
+        "n": 8
+      },
+      "budget": 177520.0,
+      "episodes": 177518.5,
+      "calibration": 0.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.01702516756916464,
+        "se": 0.0023826901356952374,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.30083098234953703,
+        "se": 0.022041469370840314,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 38.2025548304664,
+        "se": 0.1955980044304148,
+        "n": 8
+      },
+      "budget": 177520.0,
+      "episodes": 177520.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.017138065307016666,
+        "se": 0.002382066337273794,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.3270420834711199,
+        "se": 0.031043125262578943,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 38.203992520226166,
+        "se": 0.20037162236746267,
+        "n": 8
+      },
+      "budget": 177520.0,
+      "episodes": 177520.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.011237961624925345,
+        "se": 0.0011911096039715922,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5202177493342992,
+        "se": 0.006726975766189131,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 38.23229466471821,
+        "se": 0.19439686694191752,
+        "n": 8
+      },
+      "budget": 177520.0,
+      "episodes": 177520.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "method": "lp",
+      "gap": {
+        "mean": 0.012901015406016868,
+        "se": 0.001309358228862536,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5635236015843366,
+        "se": 0.012346384639166628,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 38.209705058368854,
+        "se": 0.19277898925908563,
+        "n": 8
+      },
+      "budget": 177520.0,
+      "episodes": 177520.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.007598207368984651,
+        "se": 0.0006087291385050936,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.25173912519290126,
+        "se": 0.0,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 20.656097364379093,
+        "se": 0.1094711913638088,
+        "n": 8
+      },
+      "budget": 177520.0,
+      "episodes": 177518.125,
+      "calibration": 0.0,
+      "provider": 0.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "method": "equal",
+      "gap": {
+        "mean": 0.00786380907962942,
+        "se": 0.0011888808312140815,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.4757928816156356,
+        "se": 0.00580230195236343,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 62.85314587666653,
+        "se": 0.21399118153258948,
+        "n": 8
+      },
+      "budget": 300400.0,
+      "episodes": 300398.5,
+      "calibration": 0.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.0076657371786456666,
+        "se": 0.000734435339395292,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.30083098234953703,
+        "se": 0.022041469370840314,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 62.92939761397429,
+        "se": 0.2109667804519579,
+        "n": 8
+      },
+      "budget": 300400.0,
+      "episodes": 300400.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.007695173302107037,
+        "se": 0.0009027560910564892,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.3270420834711199,
+        "se": 0.031043125262578943,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 62.80450963077601,
+        "se": 0.2050534279526104,
+        "n": 8
+      },
+      "budget": 300400.0,
+      "episodes": 300400.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.004742635983045314,
+        "se": 0.00023858765506369866,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5202177493342992,
+        "se": 0.006726975766189131,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 62.88070185726974,
+        "se": 0.1953268185040758,
+        "n": 8
+      },
+      "budget": 300400.0,
+      "episodes": 300400.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "method": "lp",
+      "gap": {
+        "mean": 0.005560429941148293,
+        "se": 0.0007383066657785985,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5635236015843366,
+        "se": 0.012346384639166628,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 62.852281502098776,
+        "se": 0.1956964894635546,
+        "n": 8
+      },
+      "budget": 300400.0,
+      "episodes": 300400.0,
+      "calibration": 5584.0,
+      "provider": 130976.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.005835412518683376,
+        "se": 0.00042595160524565295,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.25173912519290126,
+        "se": 0.0,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 34.970916600199416,
+        "se": 0.10564646927087387,
+        "n": 8
+      },
+      "budget": 300400.0,
+      "episodes": 300398.125,
+      "calibration": 0.0,
+      "provider": 0.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "method": "equal",
+      "gap": {
+        "mean": 0.029360829859663717,
+        "se": 0.0031084930609383754,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.423177456200475,
+        "se": 0.008506348485154884,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 250.03830911277328,
+        "se": 1.063596773242968,
+        "n": 8
+      },
+      "budget": 644376.0,
+      "episodes": 644372.5,
+      "calibration": 0.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.03860055888573985,
+        "se": 0.0018518588379842918,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.2807238559722901,
+        "se": 0.031966833775517844,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 250.0213611559011,
+        "se": 1.0578721620532576,
+        "n": 8
+      },
+      "budget": 644376.0,
+      "episodes": 644376.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.04012712177922462,
+        "se": 0.0016827595578086279,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.27687872023809523,
+        "se": 0.027786281718412277,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 250.00648323900532,
+        "se": 1.054836769176261,
+        "n": 8
+      },
+      "budget": 644376.0,
+      "episodes": 644376.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.03129238408013751,
+        "se": 0.0020073013654785666,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5045204276280097,
+        "se": 0.0025861268347369694,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 250.0491445347434,
+        "se": 1.0544656565362795,
+        "n": 8
+      },
+      "budget": 644376.0,
+      "episodes": 644376.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "method": "lp",
+      "gap": {
+        "mean": 0.03352852350448504,
+        "se": 0.0021145048204708086,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5725849137660001,
+        "se": 0.009456024653836605,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 250.0133623200236,
+        "se": 1.0509723387105774,
+        "n": 8
+      },
+      "budget": 644376.0,
+      "episodes": 644376.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.010029540872804235,
+        "se": 0.001189283468906195,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.07633154494644163,
+        "se": 0.0,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 114.21705290279351,
+        "se": 0.6300186116881792,
+        "n": 8
+      },
+      "budget": 644376.0,
+      "episodes": 644371.875,
+      "calibration": 0.0,
+      "provider": 0.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "method": "equal",
+      "gap": {
+        "mean": 0.01665738925404312,
+        "se": 0.001633238662861074,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.423177456200475,
+        "se": 0.008506348485154884,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 268.90894659247715,
+        "se": 1.0610786919374078,
+        "n": 8
+      },
+      "budget": 699672.0,
+      "episodes": 699668.5,
+      "calibration": 0.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.02151503809420794,
+        "se": 0.001857068743466163,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.2807238559722901,
+        "se": 0.031966833775517844,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 268.9416419835761,
+        "se": 1.0916903293061522,
+        "n": 8
+      },
+      "budget": 699672.0,
+      "episodes": 699672.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.019834906618345718,
+        "se": 0.0016381726054119144,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.27687872023809523,
+        "se": 0.027786281718412277,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 268.9260163970757,
+        "se": 1.0650562287201197,
+        "n": 8
+      },
+      "budget": 699672.0,
+      "episodes": 699672.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.015118016202903307,
+        "se": 0.000913400701823136,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5045204276280097,
+        "se": 0.0025861268347369694,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 268.9491457896074,
+        "se": 1.085206412655366,
+        "n": 8
+      },
+      "budget": 699672.0,
+      "episodes": 699672.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "method": "lp",
+      "gap": {
+        "mean": 0.016371520142291814,
+        "se": 0.0009278605287663548,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5725849137660001,
+        "se": 0.009456024653836605,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 268.9140136411879,
+        "se": 1.0670323053792046,
+        "n": 8
+      },
+      "budget": 699672.0,
+      "episodes": 699672.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.009035989686254985,
+        "se": 0.0012445756645060016,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.07633154494644163,
+        "se": 0.0,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 123.96722696104553,
+        "se": 0.5998569499840378,
+        "n": 8
+      },
+      "budget": 699672.0,
+      "episodes": 699667.875,
+      "calibration": 0.0,
+      "provider": 0.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "method": "equal",
+      "gap": {
+        "mean": 0.00856043121417116,
+        "se": 0.0007132832463446331,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.423177456200475,
+        "se": 0.008506348485154884,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 344.659862956265,
+        "se": 1.1258376071581024,
+        "n": 8
+      },
+      "budget": 920856.0,
+      "episodes": 920852.5,
+      "calibration": 0.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "method": "event_max",
+      "gap": {
+        "mean": 0.011656621539263157,
+        "se": 0.0010531127284715322,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.2807238559722901,
+        "se": 0.031966833775517844,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 344.7654365701601,
+        "se": 1.1755929619188688,
+        "n": 8
+      },
+      "budget": 920856.0,
+      "episodes": 920856.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "method": "event_subset",
+      "gap": {
+        "mean": 0.010452439884946218,
+        "se": 0.0015174113768424674,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.27687872023809523,
+        "se": 0.027786281718412277,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 344.52916466793977,
+        "se": 1.0514011567380572,
+        "n": 8
+      },
+      "budget": 920856.0,
+      "episodes": 920856.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "method": "greedy",
+      "gap": {
+        "mean": 0.007001145316607015,
+        "se": 0.0007454626552396911,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5045204276280097,
+        "se": 0.0025861268347369694,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 344.5884629181819,
+        "se": 1.1679988089742173,
+        "n": 8
+      },
+      "budget": 920856.0,
+      "episodes": 920856.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "method": "lp",
+      "gap": {
+        "mean": 0.008287326121700259,
+        "se": 0.0005669940555706175,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.5725849137660001,
+        "se": 0.009456024653836605,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 344.40890372218564,
+        "se": 1.125157423393217,
+        "n": 8
+      },
+      "budget": 920856.0,
+      "episodes": 920856.0,
+      "calibration": 17720.0,
+      "provider": 608224.0
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "method": "uniform_actions",
+      "gap": {
+        "mean": 0.00698818624854803,
+        "se": 0.0009213529936515634,
+        "n": 8
+      },
+      "coverage": {
+        "mean": 0.07633154494644163,
+        "se": 0.0,
+        "n": 8
+      },
+      "seconds": {
+        "mean": 162.92676996521186,
+        "se": 0.4590419100521655,
+        "n": 8
+      },
+      "budget": 920856.0,
+      "episodes": 920851.875,
+      "calibration": 0.0,
+      "provider": 0.0
+    }
+  ],
+  "paired": [
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "equal",
+      "mean": -0.01184311277710311,
+      "se": 0.00837578491998975,
+      "n": 16,
+      "ci95": [
+        -0.029695675742208907,
+        0.006009450188002686
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "public_best",
+      "mean": 0.0009644043358313856,
+      "se": 0.0027743087325110085,
+      "n": 16,
+      "ci95": [
+        -0.004948894752543039,
+        0.00687770342420581
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "public_endpoints",
+      "mean": 0.0037799751481111324,
+      "se": 0.0023755183135109573,
+      "n": 16,
+      "ci95": [
+        -0.0012833222827364826,
+        0.008843272578958748
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "uniform_actions",
+      "mean": 0.0025228105771191445,
+      "se": 0.0030709393255545585,
+      "n": 16,
+      "ci95": [
+        -0.004022741654127665,
+        0.009068362808365954
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "equal",
+      "mean": -0.010256066542400306,
+      "se": 0.002766035499548288,
+      "n": 16,
+      "ci95": [
+        -0.01615173165213239,
+        -0.004360401432668225
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "public_best",
+      "mean": 0.0023047583802676685,
+      "se": 0.001567578610626397,
+      "n": 16,
+      "ci95": [
+        -0.0010364563376712758,
+        0.005645973098206613
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "public_endpoints",
+      "mean": 0.0021524497338921283,
+      "se": 0.0016087913364503605,
+      "n": 16,
+      "ci95": [
+        -0.0012766078297937254,
+        0.0055815072975779825
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "uniform_actions",
+      "mean": 0.0026123802506861846,
+      "se": 0.0019381256085159984,
+      "n": 16,
+      "ci95": [
+        -0.001518636697676214,
+        0.006743397199048583
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "equal",
+      "mean": -0.00375661133987968,
+      "se": 0.0011476199653841271,
+      "n": 16,
+      "ci95": [
+        -0.006202705394078214,
+        -0.0013105172856811465
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "public_best",
+      "mean": -0.0003718161442581233,
+      "se": 0.0005703262187111996,
+      "n": 16,
+      "ci95": [
+        -0.0015874377042020063,
+        0.0008438054156857597
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "public_endpoints",
+      "mean": 6.026395954031316e-05,
+      "se": 0.0007667752229881304,
+      "n": 16,
+      "ci95": [
+        -0.0015740787413817858,
+        0.0016946066604624122
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "uniform_actions",
+      "mean": -5.122957253175797e-05,
+      "se": 0.0005537220643213387,
+      "n": 16,
+      "ci95": [
+        -0.001231460215139658,
+        0.001129001070076142
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "equal",
+      "mean": -0.10317252685429357,
+      "se": 0.01897947117718755,
+      "n": 16,
+      "ci95": [
+        -0.14362631207823007,
+        -0.06271874163035708
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "public_best",
+      "mean": 0.0008073292244513072,
+      "se": 0.0028035817838340735,
+      "n": 16,
+      "ci95": [
+        -0.005168363895875698,
+        0.006783022344778312
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "public_endpoints",
+      "mean": 0.003622900036731054,
+      "se": 0.002910112896840648,
+      "n": 16,
+      "ci95": [
+        -0.0025798587760486897,
+        0.009825658849510798
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "uniform_actions",
+      "mean": 0.002365735465739066,
+      "se": 0.00325652769265708,
+      "n": 16,
+      "ci95": [
+        -0.004575389006311294,
+        0.009306859937789427
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "equal",
+      "mean": -0.021921300103423726,
+      "se": 0.003999078553761488,
+      "n": 16,
+      "ci95": [
+        -0.030445134271256984,
+        -0.013397465935590467
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "public_best",
+      "mean": 0.0029805494118948714,
+      "se": 0.001713285505623162,
+      "n": 16,
+      "ci95": [
+        -0.0006712322012339973,
+        0.00663233102502374
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "public_endpoints",
+      "mean": 0.002828240765519331,
+      "se": 0.001393261459759386,
+      "n": 16,
+      "ci95": [
+        -0.00014142574034410908,
+        0.005797907271382772
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "uniform_actions",
+      "mean": 0.0032881712823133874,
+      "se": 0.0019175800923227476,
+      "n": 16,
+      "ci95": [
+        -0.000799053934886571,
+        0.007375396499513346
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "equal",
+      "mean": -0.01423028374275171,
+      "se": 0.00244977893238571,
+      "n": 16,
+      "ci95": [
+        -0.019451863935985594,
+        -0.009008703549517825
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "public_best",
+      "mean": -0.0006174000434703147,
+      "se": 0.0006195083655147401,
+      "n": 16,
+      "ci95": [
+        -0.0019378508678899093,
+        0.0007030507809492798
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "public_endpoints",
+      "mean": -0.00018531993967187826,
+      "se": 0.0006776150074837287,
+      "n": 16,
+      "ci95": [
+        -0.0016296221397358584,
+        0.0012589822603921018
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "uniform_actions",
+      "mean": -0.0002968134717439494,
+      "se": 0.0004109102481032933,
+      "n": 16,
+      "ci95": [
+        -0.0011726479335104612,
+        0.0005790209900225624
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "equal",
+      "mean": -0.09821732238435733,
+      "se": 0.013125873945858943,
+      "n": 16,
+      "ci95": [
+        -0.1261944604471116,
+        -0.07024018432160306
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "public_best",
+      "mean": 0.01802997675854505,
+      "se": 0.00466152429081496,
+      "n": 16,
+      "ci95": [
+        0.008094172925219531,
+        0.02796578059187057
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "public_endpoints",
+      "mean": 0.020845547570824796,
+      "se": 0.0043976250887056674,
+      "n": 16,
+      "ci95": [
+        0.011472231572024892,
+        0.0302188635696247
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "uniform_actions",
+      "mean": 0.019588382999832808,
+      "se": 0.005324007165547526,
+      "n": 16,
+      "ci95": [
+        0.008240530343925788,
+        0.03093623565573983
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "equal",
+      "mean": -0.07142402330706482,
+      "se": 0.011085472331588722,
+      "n": 16,
+      "ci95": [
+        -0.09505214827542516,
+        -0.047795898338704484
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "public_best",
+      "mean": 0.002300438132743908,
+      "se": 0.0014657132396837908,
+      "n": 16,
+      "ci95": [
+        -0.0008236556865462968,
+        0.005424531952034113
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "public_endpoints",
+      "mean": 0.002148129486368368,
+      "se": 0.0017191641271464525,
+      "n": 16,
+      "ci95": [
+        -0.0015161821119374242,
+        0.00581244108467416
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "uniform_actions",
+      "mean": 0.002608060003162424,
+      "se": 0.0016050196169668178,
+      "n": 16,
+      "ci95": [
+        -0.0008129583307425934,
+        0.006029078337067442
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "equal",
+      "mean": -0.03244214050769678,
+      "se": 0.0039208455334655765,
+      "n": 16,
+      "ci95": [
+        -0.04079922493993811,
+        -0.02408505607545545
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "public_best",
+      "mean": -0.0005001233784611286,
+      "se": 0.0005758658572929396,
+      "n": 16,
+      "ci95": [
+        -0.0017275523985450655,
+        0.0007273056416228082
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "public_endpoints",
+      "mean": -6.804327466269217e-05,
+      "se": 0.0008604480989194297,
+      "n": 16,
+      "ci95": [
+        -0.0019020449844610735,
+        0.0017659584351356892
+      ]
+    },
+    {
+      "kind": "public",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "uniform_actions",
+      "mean": -0.0001795368067347633,
+      "se": 0.0006372933290238517,
+      "n": 16,
+      "ci95": [
+        -0.0015378953835514806,
+        0.001178821770081954
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "equal",
+      "mean": -0.02742350680013546,
+      "se": 0.006821283874634354,
+      "n": 16,
+      "ci95": [
+        -0.041962729217861976,
+        -0.01288428438240895
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "event_max",
+      "mean": -0.01058333718612453,
+      "se": 0.00457609861652219,
+      "n": 16,
+      "ci95": [
+        -0.02033706050476198,
+        -0.000829613867487082
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "event_subset",
+      "mean": -0.014043507589191952,
+      "se": 0.00626369224091204,
+      "n": 16,
+      "ci95": [
+        -0.02739425157236764,
+        -0.000692763606016264
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "fixed_first",
+      "mean": -0.6449250731627985,
+      "se": 0.001821472928734256,
+      "n": 16,
+      "ci95": [
+        -0.6488074508098004,
+        -0.6410426955157965
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "greedy",
+      "mean": -0.0003879211574319766,
+      "se": 0.0013619462643525643,
+      "n": 16,
+      "ci95": [
+        -0.0032908409042626454,
+        0.0025149985893986922
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 8192,
+      "comparator": "return_best",
+      "mean": 0.001198031314403547,
+      "se": 0.0022067273107815185,
+      "n": 16,
+      "ci95": [
+        -0.003505496610307521,
+        0.005901559239114615
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "equal",
+      "mean": -0.010085316298891887,
+      "se": 0.0024845375838287672,
+      "n": 16,
+      "ci95": [
+        -0.01538098280396365,
+        -0.004789649793820125
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "event_max",
+      "mean": -0.004666652843389303,
+      "se": 0.001589957591244814,
+      "n": 16,
+      "ci95": [
+        -0.008055567229407316,
+        -0.001277738457371291
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "event_subset",
+      "mean": -0.006262178275455506,
+      "se": 0.0018274412139811153,
+      "n": 16,
+      "ci95": [
+        -0.010157277021337242,
+        -0.002367079529573769
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "fixed_first",
+      "mean": -0.657904737755556,
+      "se": 0.0009817677862375774,
+      "n": 16,
+      "ci95": [
+        -0.6599973262578095,
+        -0.6558121492533026
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "greedy",
+      "mean": -0.0010316938954185034,
+      "se": 0.0010144979183135544,
+      "n": 16,
+      "ci95": [
+        -0.003194045022825874,
+        0.001130657231988867
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 32768,
+      "comparator": "return_best",
+      "mean": -0.001198516730955189,
+      "se": 0.0011864749558224196,
+      "n": 16,
+      "ci95": [
+        -0.003727428236883255,
+        0.001330394774972877
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "equal",
+      "mean": -0.003858046875688269,
+      "se": 0.0009989690782335808,
+      "n": 16,
+      "ci95": [
+        -0.005987299063957273,
+        -0.0017287946874192648
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "event_max",
+      "mean": -0.004558087127306591,
+      "se": 0.000961517068845649,
+      "n": 16,
+      "ci95": [
+        -0.0066075122471689,
+        -0.002508662007444282
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "event_subset",
+      "mean": -0.002841775694266281,
+      "se": 0.0011117883696426362,
+      "n": 16,
+      "ci95": [
+        -0.005211496509989158,
+        -0.0004720548785434042
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "fixed_first",
+      "mean": -0.6610390548475524,
+      "se": 0.0004320768095557884,
+      "n": 16,
+      "ci95": [
+        -0.6619600047671172,
+        -0.6601181049279876
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "greedy",
+      "mean": 0.00010752458466773557,
+      "se": 0.0001878320437476563,
+      "n": 16,
+      "ci95": [
+        -0.00029282993970245857,
+        0.0005078791090379297
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 8,
+      "allocation": 131072,
+      "comparator": "return_best",
+      "mean": -0.0004136813839801731,
+      "se": 0.0004152751583819205,
+      "n": 16,
+      "ci95": [
+        -0.0012988194317783957,
+        0.00047145666381804934
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "equal",
+      "mean": -0.056784125308436004,
+      "se": 0.011769274775492819,
+      "n": 16,
+      "ci95": [
+        -0.08186974068540942,
+        -0.03169850993146259
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "event_max",
+      "mean": -0.043448361972138486,
+      "se": 0.010218849403993419,
+      "n": 16,
+      "ci95": [
+        -0.06522932389492263,
+        -0.021667400049354343
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "event_subset",
+      "mean": -0.027101953614502804,
+      "se": 0.006962791882914042,
+      "n": 16,
+      "ci95": [
+        -0.04194279321223242,
+        -0.012261114016773187
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "fixed_first",
+      "mean": -0.6473803106447987,
+      "se": 0.0029840106587498533,
+      "n": 16,
+      "ci95": [
+        -0.6537405788086502,
+        -0.6410200424809472
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "greedy",
+      "mean": 0.002392101006843582,
+      "se": 0.0018783541041120498,
+      "n": 16,
+      "ci95": [
+        -0.0016115159955932832,
+        0.006395718009280447
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 8192,
+      "comparator": "return_best",
+      "mean": -0.0037312105682252225,
+      "se": 0.002964329089132648,
+      "n": 16,
+      "ci95": [
+        -0.010049528459451597,
+        0.0025871073230011527
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "equal",
+      "mean": -0.031232830123308204,
+      "se": 0.007000086786313718,
+      "n": 16,
+      "ci95": [
+        -0.04615316192595718,
+        -0.01631249832065923
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "event_max",
+      "mean": -0.013033768265561817,
+      "se": 0.00254005932185985,
+      "n": 16,
+      "ci95": [
+        -0.018447776553953063,
+        -0.007619759977170572
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "event_subset",
+      "mean": -0.01017970945415498,
+      "se": 0.0024166609999669813,
+      "n": 16,
+      "ci95": [
+        -0.015330700445370507,
+        -0.005028718462939451
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "fixed_first",
+      "mean": -0.6566030006861351,
+      "se": 0.0010270382927737463,
+      "n": 16,
+      "ci95": [
+        -0.6587920809889923,
+        -0.6544139203832778
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "greedy",
+      "mean": -0.0008217125069005862,
+      "se": 0.001137541379203316,
+      "n": 16,
+      "ci95": [
+        -0.0032463245631597078,
+        0.0016028995493585353
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 32768,
+      "comparator": "return_best",
+      "mean": -0.0012017082024487757,
+      "se": 0.001313344976136866,
+      "n": 16,
+      "ci95": [
+        -0.0040010367555770796,
+        0.0015976203506795276
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "equal",
+      "mean": -0.009346696077132621,
+      "se": 0.0017044262846469163,
+      "n": 16,
+      "ci95": [
+        -0.012979594707733758,
+        -0.005713797446531485
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "event_max",
+      "mean": -0.006160716003338763,
+      "se": 0.0016329388509845144,
+      "n": 16,
+      "ci95": [
+        -0.009641242775915469,
+        -0.0026801892307620587
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "event_subset",
+      "mean": -0.004580025423378625,
+      "se": 0.0012286842553481823,
+      "n": 16,
+      "ci95": [
+        -0.007198903921617856,
+        -0.0019611469251393943
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "fixed_first",
+      "mean": -0.6613546218160942,
+      "se": 0.0005722093207006359,
+      "n": 16,
+      "ci95": [
+        -0.6625742571129185,
+        -0.6601349865192698
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "greedy",
+      "mean": -0.0005406004046015628,
+      "se": 0.0006305827470917503,
+      "n": 16,
+      "ci95": [
+        -0.0018846557146057067,
+        0.0008034549054025811
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 32,
+      "allocation": 131072,
+      "comparator": "return_best",
+      "mean": -0.001039001002003312,
+      "se": 0.0006452829364274125,
+      "n": 16,
+      "ci95": [
+        -0.0024143890238930666,
+        0.00033638701988644303
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "equal",
+      "mean": -0.120242592304249,
+      "se": 0.0208169046889269,
+      "n": 16,
+      "ci95": [
+        -0.1646127743525875,
+        -0.07587241025591049
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "event_max",
+      "mean": -0.059695984436097825,
+      "se": 0.012778440846449239,
+      "n": 16,
+      "ci95": [
+        -0.0869325863768499,
+        -0.032459382495345745
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "event_subset",
+      "mean": -0.06037989838338843,
+      "se": 0.014429348163150994,
+      "n": 16,
+      "ci95": [
+        -0.09113532597481255,
+        -0.029624470791964317
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "fixed_first",
+      "mean": -0.6443170734989712,
+      "se": 0.002896443376414644,
+      "n": 16,
+      "ci95": [
+        -0.6504906964186449,
+        -0.6381434505792974
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "greedy",
+      "mean": -0.005332657576313696,
+      "se": 0.003789365703483619,
+      "n": 16,
+      "ci95": [
+        -0.013409499384631825,
+        0.0027441842320044332
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 8192,
+      "comparator": "return_best",
+      "mean": -0.011593456249872732,
+      "se": 0.0030813160101281207,
+      "n": 16,
+      "ci95": [
+        -0.018161125860742845,
+        -0.005025786639002618
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "equal",
+      "mean": -0.08790045971490588,
+      "se": 0.016405728628370583,
+      "n": 16,
+      "ci95": [
+        -0.12286844255164556,
+        -0.052932476878166206
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "event_max",
+      "mean": -0.010192777965800204,
+      "se": 0.0031044257906899454,
+      "n": 16,
+      "ci95": [
+        -0.01680970490795698,
+        -0.003575851023643429
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "event_subset",
+      "mean": -0.009065561461159728,
+      "se": 0.002219736823455553,
+      "n": 16,
+      "ci95": [
+        -0.013796818505753549,
+        -0.004334304416565908
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "fixed_first",
+      "mean": -0.6561143701237278,
+      "se": 0.0009717307189084002,
+      "n": 16,
+      "ci95": [
+        -0.6581855651233793,
+        -0.6540431751240762
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "greedy",
+      "mean": -0.0003433541247623295,
+      "se": 0.0007976275131784976,
+      "n": 16,
+      "ci95": [
+        -0.002043456925603747,
+        0.001356748676079088
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 32768,
+      "comparator": "return_best",
+      "mean": -0.0008256118633627116,
+      "se": 0.0015449375761880954,
+      "n": 16,
+      "ci95": [
+        -0.004118568358727167,
+        0.0024673446320017446
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "equal",
+      "mean": -0.033609454309846715,
+      "se": 0.006168348484939901,
+      "n": 16,
+      "ci95": [
+        -0.04675697788764165,
+        -0.020461930732051777
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "event_max",
+      "mean": -0.005593511934954484,
+      "se": 0.0013912840546735407,
+      "n": 16,
+      "ci95": [
+        -0.008558963701645442,
+        -0.002628060168263527
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "event_subset",
+      "mean": -0.007694148864629519,
+      "se": 0.0015868864775691707,
+      "n": 16,
+      "ci95": [
+        -0.011076517326797866,
+        -0.0043117804024611715
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "fixed_first",
+      "mean": -0.661148287983275,
+      "se": 0.0007292031603211212,
+      "n": 16,
+      "ci95": [
+        -0.6627025477282832,
+        -0.6595940282382667
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "greedy",
+      "mean": -0.0014837582734547813,
+      "se": 0.0004911438134895854,
+      "n": 16,
+      "ci95": [
+        -0.0025306065317378668,
+        -0.00043691001517169614
+      ]
+    },
+    {
+      "kind": "unknown",
+      "dimension": 128,
+      "allocation": 131072,
+      "comparator": "return_best",
+      "mean": -0.0015856997325972358,
+      "se": 0.0006295480535210482,
+      "n": 16,
+      "ci95": [
+        -0.0029275496454598576,
+        -0.00024384981973461393
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "comparator": "equal",
+      "mean": 0.0017438966010834417,
+      "se": 0.0023963841017642317,
+      "n": 8,
+      "ci95": [
+        -0.003922651360659112,
+        0.007410444562825995
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "comparator": "event_max",
+      "mean": -0.006781762079568692,
+      "se": 0.006924927937343206,
+      "n": 8,
+      "ci95": [
+        -0.023156614616637844,
+        0.00959309045750046
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "comparator": "event_subset",
+      "mean": -0.0012542264826321536,
+      "se": 0.0035144693304810562,
+      "n": 8,
+      "ci95": [
+        -0.009564625890883393,
+        0.007056172925619086
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "comparator": "greedy",
+      "mean": 0.002384350786151339,
+      "se": 0.0029195859709244786,
+      "n": 8,
+      "ci95": [
+        -0.004519373003576064,
+        0.00928807457587874
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 1024,
+      "comparator": "uniform_actions",
+      "mean": 0.019525381927193934,
+      "se": 0.0031939073988868343,
+      "n": 8,
+      "ci95": [
+        0.011972991036337796,
+        0.027077772818050072
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "comparator": "equal",
+      "mean": -0.0015159667080616515,
+      "se": 0.0012333836096832824,
+      "n": 8,
+      "ci95": [
+        -0.00443245550230466,
+        0.0014005220861813563
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "comparator": "event_max",
+      "mean": -0.004124152163147772,
+      "se": 0.0015016736256352977,
+      "n": 8,
+      "ci95": [
+        -0.007675046035412092,
+        -0.000573258290883452
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "comparator": "event_subset",
+      "mean": -0.004237049900999799,
+      "se": 0.0017772994518566263,
+      "n": 8,
+      "ci95": [
+        -0.008439695286148984,
+        -3.4404515850613125e-05
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "comparator": "greedy",
+      "mean": 0.0016630537810915225,
+      "se": 0.0008756000601564698,
+      "n": 8,
+      "ci95": [
+        -0.00040741135533152494,
+        0.00373351891751457
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 4096,
+      "comparator": "uniform_actions",
+      "mean": 0.005302808037032217,
+      "se": 0.0013450059161484297,
+      "n": 8,
+      "ci95": [
+        0.0021223744299691673,
+        0.008483241644095266
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "comparator": "equal",
+      "mean": -0.002303379138481127,
+      "se": 0.0013916983502588482,
+      "n": 8,
+      "ci95": [
+        -0.005594222807579891,
+        0.0009874645306176375
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "comparator": "event_max",
+      "mean": -0.002105307237497373,
+      "se": 0.0009983030446019795,
+      "n": 8,
+      "ci95": [
+        -0.004465918826610349,
+        0.0002553043516156021
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "comparator": "event_subset",
+      "mean": -0.0021347433609587435,
+      "se": 0.0010656346417212016,
+      "n": 8,
+      "ci95": [
+        -0.004654568877478393,
+        0.00038508215556090587
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "comparator": "greedy",
+      "mean": 0.0008177939581029796,
+      "se": 0.0007904454028514149,
+      "n": 8,
+      "ci95": [
+        -0.0010513124105709405,
+        0.0026869003267768997
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 6,
+      "allocation": 16384,
+      "comparator": "uniform_actions",
+      "mean": -0.00027498257753508226,
+      "se": 0.0010313468094640683,
+      "n": 8,
+      "ci95": [
+        -0.002713730254385294,
+        0.0021637650993151297
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "comparator": "equal",
+      "mean": 0.004167693644821328,
+      "se": 0.002898954004301734,
+      "n": 8,
+      "ci95": [
+        -0.00268724329628411,
+        0.011022630585926767
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "comparator": "event_max",
+      "mean": -0.005072035381254801,
+      "se": 0.0022187726517743714,
+      "n": 8,
+      "ci95": [
+        -0.010318599001096058,
+        0.00017452823858645546
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "comparator": "event_subset",
+      "mean": -0.0065985982747395755,
+      "se": 0.0021098215253461325,
+      "n": 8,
+      "ci95": [
+        -0.01158753341885485,
+        -0.0016096631306242995
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "comparator": "greedy",
+      "mean": 0.002236139424347538,
+      "se": 0.002737534915332609,
+      "n": 8,
+      "ci95": [
+        -0.004237102024407181,
+        0.008709380873102256
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 1024,
+      "comparator": "uniform_actions",
+      "mean": 0.02349898263168081,
+      "se": 0.0028770830306674815,
+      "n": 8,
+      "ci95": [
+        0.016695762325223906,
+        0.030302202938137714
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "comparator": "equal",
+      "mean": -0.0002858691117513072,
+      "se": 0.0015794072031777475,
+      "n": 8,
+      "ci95": [
+        -0.004020573686589493,
+        0.0034488354630868787
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "comparator": "event_max",
+      "mean": -0.005143517951916126,
+      "se": 0.0023200178168546835,
+      "n": 8,
+      "ci95": [
+        -0.010629488344402787,
+        0.00034245244057053495
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "comparator": "event_subset",
+      "mean": -0.0034633864760539035,
+      "se": 0.0019540274617781757,
+      "n": 8,
+      "ci95": [
+        -0.008083927199294554,
+        0.0011571542471867464
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "comparator": "greedy",
+      "mean": 0.0012535039393885075,
+      "se": 0.0008375785671343364,
+      "n": 8,
+      "ci95": [
+        -0.0007270546525751757,
+        0.0032340625313521908
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 4096,
+      "comparator": "uniform_actions",
+      "mean": 0.00733553045603683,
+      "se": 0.0021111809330989634,
+      "n": 8,
+      "ci95": [
+        0.002343380823382212,
+        0.012327680088691447
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "comparator": "equal",
+      "mean": -0.00027310509247090164,
+      "se": 0.0011080002016322361,
+      "n": 8,
+      "ci95": [
+        -0.002893109239363377,
+        0.0023468990544215735
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "comparator": "event_max",
+      "mean": -0.0033692954175628988,
+      "se": 0.0009111368721660615,
+      "n": 8,
+      "ci95": [
+        -0.0055237917614670545,
+        -0.001214799073658743
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "comparator": "event_subset",
+      "mean": -0.0021651137632459592,
+      "se": 0.0014939211588794747,
+      "n": 8,
+      "ci95": [
+        -0.005697675964614389,
+        0.0013674484381224704
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "comparator": "greedy",
+      "mean": 0.0012861808050932434,
+      "se": 0.0008349606541171641,
+      "n": 8,
+      "ci95": [
+        -0.0006881874062630257,
+        0.0032605490164495125
+      ]
+    },
+    {
+      "kind": "pce",
+      "dimension": 10,
+      "allocation": 16384,
+      "comparator": "uniform_actions",
+      "mean": 0.0012991398731522288,
+      "se": 0.0009545622962455728,
+      "n": 8,
+      "ci95": [
+        -0.0009580412816402989,
+        0.0035563210279447566
+      ]
+    }
+  ],
+  "status": "complete"
+}

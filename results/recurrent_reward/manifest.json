@@ -1,0 +1,22 @@
+{
+  "arguments": {
+    "seeds": 12,
+    "horizons": [
+      3,
+      5
+    ],
+    "p": 4,
+    "n_regression": 64,
+    "sizes": [
+      64,
+      256,
+      1024
+    ],
+    "workers": 8
+  },
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "status": "complete",
+  "cases": 24,
+  "elapsed": 136.90043976623565
+}

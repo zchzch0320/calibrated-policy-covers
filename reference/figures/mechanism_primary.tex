@@ -1,0 +1,24 @@
+\begin{table}[ht]
+\caption{All twelve predeclared contrasts at 65536 fitting episodes per stage. The endpoint is the within-seed worst-task gap. Negative differences favour the first method. The intervals are unadjusted; the last column applies Holm correction across all twelve tests.}
+\label{tab:mechanism-primary}
+\medskip
+\centering\footnotesize
+\begin{tabular}{llrr}
+\toprule
+Setting & Predeclared contrast & Mean difference [paired 95\% CI] & Holm $p$\\
+\midrule
+Binary 10 & LP 1024 $-$ LP 64 & $-0.000037\ [-0.000263,0.000188]$ & 1.000\\
+Binary 10 & Blend 64 $-$ LP 64 & $-0.000039\ [-0.000207,0.000129]$ & 1.000\\
+Binary 10 & Greedy 4096 $-$ LP 64 & $-0.000258\ [-0.000639,0.000122]$ & 1.000\\
+Binary 10 & LP 64 $-$ uniform & $-0.005170\ [-0.006299,-0.004040]$ & $1.94\times10^{-9}$\\
+Four-state 6, $.20$ & LP 1024 $-$ LP 64 & $-0.000442\ [-0.001234,0.000349]$ & 1.000\\
+Four-state 6, $.20$ & Blend 64 $-$ LP 64 & $0.000094\ [-0.000623,0.000812]$ & 1.000\\
+Four-state 6, $.20$ & Greedy 4096 $-$ LP 64 & $-0.000177\ [-0.001174,0.000821]$ & 1.000\\
+Four-state 6, $.20$ & LP 64 $-$ uniform & $0.000209\ [-0.000862,0.001280]$ & 1.000\\
+Four-state 10, $.02$ & LP 1024 $-$ LP 64 & $-0.000201\ [-0.000605,0.000203]$ & 1.000\\
+Four-state 10, $.02$ & Blend 64 $-$ LP 64 & $0.000008\ [-0.000270,0.000285]$ & 1.000\\
+Four-state 10, $.02$ & Greedy 4096 $-$ LP 64 & $0.000022\ [-0.000383,0.000427]$ & 1.000\\
+Four-state 10, $.02$ & LP 64 $-$ uniform & $0.000160\ [-0.000275,0.000596]$ & 1.000\\
+\bottomrule
+\end{tabular}
+\end{table}

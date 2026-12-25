@@ -1,0 +1,24 @@
+{
+  "arguments": {
+    "horizons": [
+      6,
+      10
+    ],
+    "seeds": 8,
+    "p": 4,
+    "n_regression": 64,
+    "n_calibration": 64,
+    "beta": 0.005,
+    "sizes": [
+      1024,
+      4096,
+      16384
+    ],
+    "workers": 8
+  },
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "status": "complete",
+  "elapsed": 1882.4073142874986,
+  "rows": 288
+}

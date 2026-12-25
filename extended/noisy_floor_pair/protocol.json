@@ -1,0 +1,30 @@
+{
+  "version": "noisy-floor-pair-20261108-v1",
+  "base_hash": "ba8177edbc364e279dac214d9e90da4a4041f480ad32358ad0a671be654a4f53",
+  "prior_runner_and_protocol": "9797ee0b3d00fa45504e251665eb96807c475a4db4a7f33589da03a273eca1ad",
+  "fresh_inclusive_seeds": [
+    20064,
+    20095
+  ],
+  "setting": [
+    10,
+    4
+  ],
+  "rates": {
+    "lp": 0.1,
+    "greedy": 0.1
+  },
+  "greedy_steps": 256,
+  "caps": [
+    1.25,
+    2,
+    5
+  ],
+  "primary_cap": 5,
+  "access": "Generate one new environment and one PCE library per seed with the prior protocol; both arms use literally the same archived calibration observations (256 per calibrated member), decoder class and frequency table. Retain the declared empty-cover and failed-optimizer fallbacks.",
+  "sampling": "Each arm mixes its own cover weights with a full uniform-action policy with probability 0.10, once per fitting roll-in. Final fitted action is uniform for both. Direct fresh independent stage buffers with common random numbers across arms; same physical provider/calibration data but charge each arm their full costs. Training never uses true occupancies.",
+  "budget": "Identical per-seed total ceil(c*(provider+256*calibrated_members)), same integer fitting count in every fitted stage, same four public tasks reuse that arm's own fitting data. Only c=5 is primary; the nested 1.25 and 2 caps are descriptive.",
+  "primary_endpoint": "Seedwise maximum exact Nash gap across the four tasks, then paired LP+10% minus greedy+10% across all 32 seeds. Report both mean gaps, paired mean difference, two-sided paired-t 95% interval and p. One primary test; no interim testing or significance stopping.",
+  "missing": "Secondary descriptive endpoint: count seeds with any zero among 3 critical lanes times 16 joint actions at the last fitted stage, and report paired discordances (LP only, greedy only). Do not count cells or tasks as independent observations.",
+  "completion": "Use all 32 assigned seeds; report failed seeds and do not substitute seeds. No selection based on either outcome."
+}

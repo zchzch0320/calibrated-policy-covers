@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite the accompanying paper."
+type: software
+license: MIT
+title: "Calibrating Policy Covers for Nash Equilibrium Learning"
+authors: &authors
+  - family-names: Zhou
+    given-names: Chenhao
+  - family-names: Chen
+    given-names: Chufan
+  - family-names: Zhang
+    given-names: Chao
+  - family-names: Zhao
+    given-names: Hanbin
+  - family-names: Qian
+    given-names: Hui
+preferred-citation:
+  type: conference-paper
+  title: "Calibrating Policy Covers for Nash Equilibrium Learning"
+  authors: *authors
+  conference:
+    name: "The Fifteenth International Conference on Learning Representations"
+  year: 2027
+  url: "https://openreview.net/forum?id=l4MAf7JUTf"

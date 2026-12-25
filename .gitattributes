@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Keep the recorded bytes used by the source and data integrity checks.
+results/** -text
+reference/** -text
+*.npz binary
+*.pdf binary
+*.py text eol=lf

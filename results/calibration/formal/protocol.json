@@ -1,0 +1,51 @@
+{
+  "version": "20260924-v1",
+  "source_hash": "a311cb669895e568174767985859bdf4b1a63c33c70f79cbf4c408cf983d8e57",
+  "smoke": false,
+  "H": 10,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "calibration_counts": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "calibration_beta": 0.005,
+  "l1_alpha": 0.01,
+  "greedy_iterations": 256,
+  "methods": [
+    "lp",
+    "greedy",
+    "l1",
+    "event_max",
+    "event_subset",
+    "equal",
+    "uniform_actions"
+  ],
+  "tasks": [
+    "success",
+    "failure",
+    "action_tradeoff"
+  ],
+  "fixed_cap": "N_PCE + 64 * sum(M_h for h=2..H-1) + 2*(H-1)*n_reference",
+  "references": [
+    4096,
+    16384
+  ],
+  "equal_fit": "floor((fixed_cap-N_PCE-128*sum(M_h))/(H-1))",
+  "failure_rule": "Retain empty provider stages with uniform fallback; retain optimizer failures with equal fallback; charge all attempted work.",
+  "reuse": "All methods reuse one set of stage buffers across all three public reward tasks; episodes counted once.",
+  "diagnostics": "Evaluator-only true dynamic best responses and Bellman residuals; no tuning on these values.",
+  "numerical": "Practical calibration counts are not the theorem sufficient schedule.",
+  "sample_storage": "Raw calibration trajectories; exact integer transition histograms and fitted heads for replay.",
+  "computational": "Batched simulator and finite histograms used for every method in this batch; no cross-batch timing claims."
+}
