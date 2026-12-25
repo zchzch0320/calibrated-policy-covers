@@ -28,6 +28,23 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python examples/calibrate.py
       - run: python examples/paired_gap.py
+      - name: Check a fresh recurrent-reward run against the recorded seed
+        run: |
+          python code/run_recurrent.py --output derived/recurrent-smoke --horizons 3 --sizes 64 --seeds 1 --workers 1
+          python - <<'PY'
+          import csv
+          from pathlib import Path
+
+          def gaps(path):
+              with Path(path).open(newline="") as stream:
+                  return {(r["cover"], r["method"]): float(r["true_gap"]) for r in csv.DictReader(stream)
+                          if (r["H"], r["seed"], r["allocation_n"]) == ("3", "0", "64")}
+
+          expected = gaps("results/recurrent_reward/all_results.csv")
+          observed = gaps("derived/recurrent-smoke/all_results.csv")
+          assert len(expected) == 6 and observed.keys() == expected.keys()
+          assert max(abs(observed[k] - expected[k]) for k in expected) < 1e-9
+          PY
       - run: python reproduce.py
       - run: python check_extended.py --replay
       - run: python rerun_extended.py tests

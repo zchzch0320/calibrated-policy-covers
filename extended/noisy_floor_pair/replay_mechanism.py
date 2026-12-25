@@ -1,4 +1,4 @@
-"""Post hoc replay of matched-floor fits at the primary cap, with no new trajectories.
+"""Post hoc replay of the matched mixtures at the primary cap.
 
 Run in the frozen environment with noisy_bottleneck_study on PYTHONPATH.
 The buffer directory and output path are the two command-line arguments.
@@ -8,7 +8,6 @@ import hashlib
 import io
 import json
 from pathlib import Path
-import sys
 
 import numpy as np
 from noisy_bottleneck_study import TerminalTask, fit_histograms, make_bottleneck, source_hash
@@ -99,15 +98,21 @@ def replay(data):
                                    for arm in stages})
 
 
-def main(directory, output):
-    root=directory.resolve().parents[2]
-    versions=json.loads((root/'source_versions.json').read_text())
-    assert source_hash()==versions['lanes']['distributed']
-    checks={path:digest for digest,path in (row.split('  ',1) for row in
-            (root/'CHECKSUMS.sha256').read_text().splitlines())}
+def main(directory, output, fresh=False):
+    if fresh:
+        # New runs use the recorded implementation version and new buffers.
+        version=json.loads((directory/'version.json').read_text())
+        assert source_hash()==version['base']
+    else:
+        root=directory.resolve().parents[2]
+        versions=json.loads((root/'source_versions.json').read_text())
+        assert source_hash()==versions['lanes']['distributed']
+        checks={path:digest for digest,path in (row.split('  ',1) for row in
+                (root/'CHECKSUMS.sha256').read_text().splitlines())}
     def load(path):
         data=path.read_bytes()
-        assert hashlib.sha256(data).hexdigest()==checks[path.relative_to(root).as_posix()]
+        if not fresh:
+            assert hashlib.sha256(data).hexdigest()==checks[path.relative_to(root).as_posix()]
         return data
     jobs=[]
     for seed in range(20064,20096):
@@ -125,4 +130,12 @@ def main(directory, output):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]),Path(sys.argv[2]))
+    import argparse
+    if not __debug__:
+        raise SystemExit('Run without -O to keep the replay checks enabled.')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path)
+    parser.add_argument('output', type=Path)
+    parser.add_argument('--fresh', action='store_true', help='Read a new run with version.json')
+    args = parser.parse_args()
+    main(args.directory, args.output, args.fresh)

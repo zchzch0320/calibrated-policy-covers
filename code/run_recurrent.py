@@ -75,5 +75,18 @@ if __name__ == '__main__':
         for future in as_completed(futures):
             done=future.result()
             print(json.dumps({k:done[k] for k in ['H','p','seed','elapsed','pce_episodes','policy_cover_max_deficit']}),flush=True)
+    # Aggregate only cases in the requested grid, even if other CSVs exist.
+    rows = []
+    for h, p, seed, _, sizes, folder in configs:
+        case = Path(folder) / f"case_H{h}_p{p}_seed{seed}.csv"
+        with case.open(newline="", encoding="utf-8") as stream:
+            records = list(csv.DictReader(stream))
+        if len(records) != 6 * len(sizes):
+            raise ValueError(f"Incomplete recurrent-reward case: {case.name}")
+        rows.extend(records)
+    with (Path(args.output) / "all_results.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
+        writer.writeheader()
+        writer.writerows(rows)
     manifest.update(status='complete',elapsed=perf_counter()-start)
     path.write_text(json.dumps(manifest,indent=2))

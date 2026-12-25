@@ -53,6 +53,9 @@ def main():
         run(mix/'summarize_mix.py',mix/'holdout')
     elif args.group=='paired':
         run(pair/'run_pair.py',workers)
+        run(pair/'export_pairs.py',pair/'results',pair)
+        run(pair/'replay_mechanism.py',pair/'results',pair/'replay_mechanism.json','--fresh')
+        run(pair/'summarize_mechanism.py')
     print('Completed',args.group,'in',out)
 
 if __name__=='__main__':
